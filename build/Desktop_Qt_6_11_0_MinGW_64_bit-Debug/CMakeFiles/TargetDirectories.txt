@@ -1,0 +1,5 @@
+C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/WordLadderQt/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/WordLadderQt.dir
+C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/WordLadderQt/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/edit_cache.dir
+C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/WordLadderQt/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/WordLadderQt/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/WordLadderQt_autogen_timestamp_deps.dir
+C:/Users/Ana/Desktop/OOP/EXTRA_CREDITS/WordLadderQt/build/Desktop_Qt_6_11_0_MinGW_64_bit-Debug/CMakeFiles/WordLadderQt_autogen.dir
